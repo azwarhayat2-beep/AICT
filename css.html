@@ -1,0 +1,38 @@
+body { background-color: #eef3f8; font-family: Arial; margin: 0; }
+
+header { background-color: #2F75B5; padding: 10px; text-align: center; }
+h1 { color: yellow; font-size: 40px; }
+
+.nav { background-color: #333333; }
+.nav a { display: inline-block; padding: 10px 15px; color: white;
+         background-color: #333333; text-decoration: none; }
+.nav a:hover { background-color: #2F75B5; color: white; }
+
+.content-box { background-color: #f2f2f2; border: 2px solid #333333;
+               margin: 20px; padding: 15px; border-radius: 8px; }
+
+footer { background-color: #333333; color: white; text-align: center; padding: 10px; }
+                                                                                             
+table { border-collapse: collapse; width: 100%; background-color: white; }
+th, td { border: 1px solid #333333; padding: 8px; text-align: left; }
+th { background-color: #2F75B5; color: white; }
+
+form label { display: block; margin-top: 10px; }
+form input[type=submit] { padding: 8px 16px; background-color: #2F75B5;
+                          color: white; border: none; margin-top: 10px; }
+
+.green-section { background-color: #d9f2d9; }
+.bordered { border: 3px solid #2F75B5; padding: 10px; overflow: hidden; }
+
+.profile-img { border: 4px solid #333333; width: 200px; height: 200px;
+               padding: 5px; float: left; margin-right: 15px; object-fit: cover; }
+.image-text { overflow: auto; }
+.red-word { color: red; font-weight: bold; }
+
+@media (max-width: 600px) {
+  .nav a { display: block; }
+  .content-box { margin: 10px; }
+  .profile-img { float: none; }
+}
+
+body { background-image: url('bg.jpg'); background-size: cover; background-attachment: fixed; }
